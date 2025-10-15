@@ -1,0 +1,17 @@
+/* Your custom css code goes here */
+.sticky {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  opacity: 0.8;
+}
+html {
+  scroll-behavior: smooth;
+}
+.lokiTxt {
+    font-family: 'Loki';
+    src: url('../fonts/loki/Loki-Regular.woff2') format('woff2'),
+        url('../fonts/loki/Loki-Regular.woff') format('woff');
+    font-weight: bold;
+    text-shadow: 2px 2px 4px #000000;
+}
